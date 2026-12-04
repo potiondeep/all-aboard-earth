@@ -1,7 +1,7 @@
 /** Whole-site check: every page renders, every link resolves, no console errors. Usage: node scripts/site-proof.mjs [base] */
 import puppeteer from "puppeteer-core";
 const BASE = process.argv[2] || "https://all-aboard-earth.vercel.app";
-const PAGES = ["/", "/cool-careers", "/edutainment", "/regenerative-art"];
+const PAGES = ["/", "/edutainment", "/regenerative-art"];
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const b = await puppeteer.launch({ executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", headless: "new", args: ["--hide-scrollbars"] });
 const links = new Map();

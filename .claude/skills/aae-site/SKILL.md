@@ -32,7 +32,7 @@ These override anything below. They are not preferences.
 
 | | |
 |---|---|
-| Pages | `/`, `/cool-careers`, `/edutainment`, `/regenerative-art`, `/book-a-demo` |
+| Pages | `/`, `/edutainment`, `/regenerative-art`, `/contact`, `/donate`, `/privacy`. `/cool-careers` is archived (`archive/cool-careers/`) and temporarily redirects to the portal |
 | Build | Vite multi-page — each page is a real HTML entry in `vite.config.js` + a `src/*-main.jsx` |
 | Routing | `vercel.json` `rewrites` map the clean path to `<dir>/index.html`. **A new page needs all three: the dir, the Vite input, and the rewrite** |
 | Palette | `src/theme.js` — `T.*` and `LINKS.*`. One source of truth, mostly |
@@ -47,7 +47,7 @@ These override anything below. They are not preferences.
 |---|---|---|
 | `www.allaboardearth.com` | this site (Vercel) | apex 308s to www |
 | `cards.allaboardearth.com` | **the old Wix site** | archive only. The printed Cool Careers deck's QR codes (`/coolcareers/:slug`, `/coolactions/:slug`) now redirect to the portal's Deck Explorer card (`cool-careers.…/s/explore?card=:slug`); until 2026-11 they went here as permanent 308s, which phones cache, so keep the Wix subscription alive a while longer |
-| `cool-careers.allaboardearth.com` | the game platform | its Deck Explorer takes `?card=<slug>`, and every printed Career/Action QR lands there (all 85 Wix slugs match its card slugs exactly) |
+| `cool-careers.allaboardearth.com` | the game platform | every site link to Cool Careers goes to `/s?from=site` (`LINKS.coolCareers`), which opens on the music video; school-facing copy lives at `/t/schools`. Its Deck Explorer takes `?card=<slug>`, and every printed Career/Action QR lands there (all 85 Wix slugs match its card slugs exactly) |
 | `new.allaboardearth.com` | staging | point it at a branch to compare designs; `noindex` via a host-matched header in `vercel.json` |
 
 ## The loop
@@ -147,7 +147,7 @@ and every page flashes the old colour before React mounts:
 1. `src/index.css` — paints `html, body, #root` **before React**
 2. `index.html` (and each page's) `<meta name="theme-color">`
 3. Hard-coded card/raised surfaces (e.g. `#12301F`) inside page `<style>` blocks
-4. Per-page gradients — e.g. Cool Careers' `.cc-top` radial wash
+4. Per-page gradients inside page `<style>` blocks
 5. Divider art with the old background baked in (below)
 
 Then check contrast, because accent colours tuned for one background may fail on another:

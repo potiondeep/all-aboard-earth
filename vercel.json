@@ -5,10 +5,6 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/cool-careers",
-      "destination": "/cool-careers/index.html"
-    },
-    {
       "source": "/edutainment",
       "destination": "/edutainment/index.html"
     },
@@ -61,6 +57,21 @@
       "permanent": true
     },
     {
+      "source": "/cool-careers",
+      "destination": "https://cool-careers.allaboardearth.com/s?from=site",
+      "permanent": false
+    },
+    {
+      "source": "/cool-careers/",
+      "destination": "https://cool-careers.allaboardearth.com/s?from=site",
+      "permanent": false
+    },
+    {
+      "source": "/cool-careers/index.html",
+      "destination": "https://cool-careers.allaboardearth.com/s?from=site",
+      "permanent": false
+    },
+    {
       "source": "/grooves",
       "destination": "https://open.spotify.com/artist/3PxV0vuP14pMfk7HJi1YFE",
       "permanent": true
@@ -87,18 +98,18 @@
     },
     {
       "source": "/curriculum",
-      "destination": "/cool-careers",
-      "permanent": true
+      "destination": "https://cool-careers.allaboardearth.com/s?from=site",
+      "permanent": false
     },
     {
       "source": "/mentorship",
-      "destination": "/cool-careers",
-      "permanent": true
+      "destination": "https://cool-careers.allaboardearth.com/s?from=site",
+      "permanent": false
     },
     {
       "source": "/solar",
-      "destination": "/cool-careers",
-      "permanent": true
+      "destination": "https://cool-careers.allaboardearth.com/s?from=site",
+      "permanent": false
     },
     {
       "source": "/book-online",

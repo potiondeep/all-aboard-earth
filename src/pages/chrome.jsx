@@ -37,9 +37,10 @@ export function useLoopVideo(ref, { reduced }) {
   return ready;
 }
 
-/* The site is five separate HTML entries, so there is no router to ask where we
+/* Each page is a separate HTML entry, so there is no router to ask where we
    are — the path is the only source of truth, and it arrives with or without a
-   trailing slash depending on whether Vercel or the dev server served it. */
+   trailing slash depending on whether Vercel or the dev server served it.
+   Cool Careers leaves for the portal, so it is never "here". */
 const PAGES = [
   { href: LINKS.home,        en: "Home",                     es: "Inicio" },
   { href: LINKS.coolCareers, en: "Cool Careers",             es: "Cool Careers" },

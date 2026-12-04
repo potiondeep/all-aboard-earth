@@ -20,7 +20,9 @@ const mailTo = (subject) => `mailto:${BOOKING_EMAIL}?subject=${encodeURIComponen
 
 export const LINKS = {
   home: "/",
-  coolCareers: "/cool-careers",
+  // Straight into the portal: `from=site` opens it on the music video. The site's own
+  // /cool-careers page is archived (archive/cool-careers/) and redirects here too.
+  coolCareers: "https://cool-careers.allaboardearth.com/s?from=site",
   edutainment: "/edutainment",
   contact: "/contact",
   regenArt: "/regenerative-art",

@@ -12,12 +12,13 @@ and one page. If nothing product-facing changed, leave it alone.
 ## File map (read this before searching)
 Workflow rules live in the `aae-site` skill; this is only where things are. Keep it current.
 
-- **Pages**: home `src/AllAboardEarthPrototype.jsx` (1,400 lines, carries its own `<style>`, grep it) · sub pages `src/pages/{CoolCareers,Edutainment,RegenArt,Contact,Donate,Privacy}.jsx`, each with a `*Copy.js` (EN/ES strings) · `src/pages/coolCareersDeck.js` (thematic grouping).
-- **Entries**: one HTML folder per page (`cool-careers/`, `edutainment/`, `regenerative-art/`, `contact/`, `donate/`, `privacy/`) + `src/*-main.jsx`, registered in `vite.config.js`. Redirects are in `vercel.json`.
+- **Pages**: home `src/AllAboardEarthPrototype.jsx` (1,400 lines, carries its own `<style>`, grep it) · sub pages `src/pages/{Edutainment,RegenArt,Contact,Donate,Privacy}.jsx`, each with a `*Copy.js` (EN/ES strings).
+- **Entries**: one HTML folder per page (`edutainment/`, `regenerative-art/`, `contact/`, `donate/`, `privacy/`) + `src/*-main.jsx`, registered in `vite.config.js`. Redirects are in `vercel.json`.
 - **Shared**: `src/pages/chrome.jsx` (nav, `PageMenu`, footer, `chromeCss`, `useLang`, `useLoopVideo`) · `src/theme.js` (palette `T.*`, `LINKS.*`, `mailTo()`) · `src/index.css` (pre-React paint) · `src/wixCardArt.js`.
 - **Ornaments** (`src/ornaments/`): `Divider` (+`dividerTuning.js`, `DividerTunePanel` via `?tune`) · `Train` · `CtaCrossing` · `FeltLoop` · `Seed`.
 - **Art**: `src/assets/` (originals are read-only; `divider-layers*`) · `public/art/`.
-- **Proof scripts** (`scripts/`): `site-proof.mjs` (whole site) · `verify-site.mjs` (deployed build) · `lcp-probe.mjs` · page proofs `cool-careers-` / `pages-` / `felt-` / `train-` / `mark-scroll-` / `cta-crossing-` / `earth-round-` / `divider-sharpness` / `remaster-proof.mjs` · tools `divider-tone.sh`, `felt-earth-key.py`.
+- **Proof scripts** (`scripts/`): `site-proof.mjs` (whole site) · `verify-site.mjs` (deployed build) · `lcp-probe.mjs` · page proofs `pages-` / `felt-` / `train-` / `mark-scroll-` / `cta-crossing-` / `earth-round-` / `divider-sharpness` / `remaster-proof.mjs` · tools `divider-tone.sh`, `felt-earth-key.py`.
 - **Open-items lists**: `CONTENT_NEEDED.md` (Spanish sign-off) · `MISSING_ART.md`.
+- **Archive**: `archive/cool-careers/` is the retired `/cool-careers` page (not built); its README says how to restore.
 - **Skip** `remaster-proof/`: screenshots only.
 <!-- FILE-MAP:END -->
