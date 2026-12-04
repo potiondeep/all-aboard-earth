@@ -42,7 +42,7 @@ export const edCopy = {
     cta_head: "Bring the show to your stage.",
     cta_sub: "Assemblies, festivals, markets and community events — bilingual, all ages.",
     footer: "ALL ABOARD EARTH · UP WE GO! 🌱",
-    give: "Donations are held for us by our fiscal sponsor,",
+    give: "Donate through our fiscal sponsor,",
   },
   es: {
     nav_cta: "Reserva un show",
@@ -86,7 +86,7 @@ export const edCopy = {
     cta_head: "Lleva el show a tu escenario.",
     cta_sub: "Asambleas, festivales, mercados y eventos comunitarios — bilingüe, todas las edades.",
     footer: "ALL ABOARD EARTH · ¡ARRIBA VAMOS! 🌱",
-    give: "Las donaciones las administra nuestro patrocinador fiscal,",
+    give: "Dona a través de nuestro patrocinador fiscal,",
   },
 };
 

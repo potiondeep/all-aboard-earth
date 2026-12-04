@@ -4,6 +4,9 @@ Open copy/content questions. Art gaps live in `MISSING_ART.md`.
 
 ## Needs your sign-off
 
+- **Spanish donate page** (`src/pages/donateCopy.js`), including the sponsor fine print, which is legal wording.
+  The footer sponsor line changed in both languages too.
+
 1. **Spanish mission.** The official English mission is used verbatim everywhere.
    The Spanish rendering is mine, not official:
 

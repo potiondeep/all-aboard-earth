@@ -21,6 +21,10 @@
       "destination": "/contact/index.html"
     },
     {
+      "source": "/donate",
+      "destination": "/donate/index.html"
+    },
+    {
       "source": "/privacy",
       "destination": "/privacy/index.html"
     }

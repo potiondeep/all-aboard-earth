@@ -46,6 +46,7 @@ const PAGES = [
   { href: LINKS.edutainment, en: "Environmental Edutainment", es: "Edutenimiento Ambiental" },
   { href: LINKS.regenArt,    en: "Regenerative Art",         es: "Arte Regenerativo" },
   { href: LINKS.contact,     en: "Contact Us",               es: "Contáctanos" },
+  { href: LINKS.donate,      en: "Donate",                   es: "Donar" },
 ];
 const MENU_TEXT = {
   en: { label: "Menu", here: "You are here" },
@@ -145,7 +146,7 @@ export function SiteFooter({ footer, give }) {
   return (
     <footer>
       <div>{footer}</div>
-      <p>{give} <a href={LINKS.donate} target="_blank" rel="noopener noreferrer">Tessa Foundation</a></p>
+      <p><a href={LINKS.donate}>{give} Tessa Foundation →</a></p>
       <p><a href={LINKS.instagram} target="_blank" rel="noopener noreferrer">@allaboardearth</a></p>
     </footer>
   );

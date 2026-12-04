@@ -12,8 +12,8 @@ and one page. If nothing product-facing changed, leave it alone.
 ## File map (read this before searching)
 Workflow rules live in the `aae-site` skill; this is only where things are. Keep it current.
 
-- **Pages**: home `src/AllAboardEarthPrototype.jsx` (1,400 lines, carries its own `<style>`, grep it) · sub pages `src/pages/{CoolCareers,Edutainment,RegenArt,Contact}.jsx`, each with a `*Copy.js` (EN/ES strings) · `src/pages/coolCareersDeck.js` (thematic grouping).
-- **Entries**: one HTML folder per page (`cool-careers/`, `edutainment/`, `regenerative-art/`, `contact/`, `privacy/`) + `src/*-main.jsx`, registered in `vite.config.js`. Redirects are in `vercel.json`.
+- **Pages**: home `src/AllAboardEarthPrototype.jsx` (1,400 lines, carries its own `<style>`, grep it) · sub pages `src/pages/{CoolCareers,Edutainment,RegenArt,Contact,Donate,Privacy}.jsx`, each with a `*Copy.js` (EN/ES strings) · `src/pages/coolCareersDeck.js` (thematic grouping).
+- **Entries**: one HTML folder per page (`cool-careers/`, `edutainment/`, `regenerative-art/`, `contact/`, `donate/`, `privacy/`) + `src/*-main.jsx`, registered in `vite.config.js`. Redirects are in `vercel.json`.
 - **Shared**: `src/pages/chrome.jsx` (nav, `PageMenu`, footer, `chromeCss`, `useLang`, `useLoopVideo`) · `src/theme.js` (palette `T.*`, `LINKS.*`, `mailTo()`) · `src/index.css` (pre-React paint) · `src/wixCardArt.js`.
 - **Ornaments** (`src/ornaments/`): `Divider` (+`dividerTuning.js`, `DividerTunePanel` via `?tune`) · `Train` · `CtaCrossing` · `FeltLoop` · `Seed`.
 - **Art**: `src/assets/` (originals are read-only; `divider-layers*`) · `public/art/`.

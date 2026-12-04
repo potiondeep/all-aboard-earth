@@ -61,7 +61,7 @@ export const raCopy = {
     cta_head: "Put it on your wall.",
     cta_sub: "Murals, installations and commissioned work for schools, municipalities, festivals and cultural spaces.",
     footer: "ALL ABOARD EARTH · UP WE GO! 🌱",
-    give: "Donations are held for us by our fiscal sponsor,",
+    give: "Donate through our fiscal sponsor,",
   },
   es: {
     nav_cta: "Encarga un proyecto",
@@ -124,7 +124,7 @@ export const raCopy = {
     cta_head: "Ponlo en tu muro.",
     cta_sub: "Murales, instalaciones y obra por encargo para escuelas, municipios, festivales y espacios culturales.",
     footer: "ALL ABOARD EARTH · ¡ARRIBA VAMOS! 🌱",
-    give: "Las donaciones las administra nuestro patrocinador fiscal,",
+    give: "Dona a través de nuestro patrocinador fiscal,",
   },
 };
 

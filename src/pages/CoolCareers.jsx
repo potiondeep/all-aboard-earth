@@ -621,7 +621,7 @@ export default function CoolCareers() {
 
       <footer>
         <div>{c.footer}</div>
-        <p>{c.give} <a href={LINKS.donate} target="_blank" rel="noopener noreferrer">Tessa Foundation</a></p>
+        <p><a href={LINKS.donate}>{c.give} Tessa Foundation →</a></p>
         <p><a href={LINKS.instagram} target="_blank" rel="noopener noreferrer">@allaboardearth</a></p>
       </footer>
     </div>

@@ -139,7 +139,7 @@ const copy = {
     cta_btn: "Give us a holler",
     cta_alt: "or say hola: allaboardearth@gmail.com",
     footer: "ALL ABOARD EARTH · UP WE GO! 🌱",
-    give: "Donations are held for us by our fiscal sponsor,",
+    give: "Donate through our fiscal sponsor,",
   },
   es: {
     nav_cta: "Reserva una demo",
@@ -201,7 +201,7 @@ const copy = {
     cta_btn: "Dinos hola",
     cta_alt: "o di hola: allaboardearth@gmail.com",
     footer: "ALL ABOARD EARTH · ¡ARRIBA VAMOS! 🌱",
-    give: "Las donaciones las administra nuestro patrocinador fiscal,",
+    give: "Dona a través de nuestro patrocinador fiscal,",
   },
 };
 
@@ -1392,10 +1392,7 @@ export default function App() {
         <RootsMark />
         <div>{c.footer}</div>
         <p className="footer-give">
-          {c.give}{" "}
-          <a href="https://www.tessafoundation.org/donate" target="_blank" rel="noopener noreferrer">
-            Tessa Foundation
-          </a>
+          <a href={LINKS.donate}>{c.give} Tessa Foundation →</a>
         </p>
         <p className="footer-social">
           <a href="https://www.instagram.com/allaboardearth" target="_blank" rel="noopener noreferrer">@allaboardearth</a>
