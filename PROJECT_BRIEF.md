@@ -1,6 +1,6 @@
 # All Aboard Earth site — Project Brief
 
-**Last refreshed:** 2026-12-03 · after commit `7721a26` + Cool Careers going straight to the portal
+**Last refreshed:** 2026-12-04 · after commit `adeabf1` + Cool Careers going straight to the portal
 Read by the All Aboard Earth claude.ai Project on "sync from the repo". Refreshed by Claude Code at the end of every
 session that changes the site (see `CLAUDE.md`). Workflow detail lives in `.claude/skills/aae-site/SKILL.md`.
 
@@ -26,7 +26,7 @@ plus Cool Careers, marking the current page. The homepage has its own nav and im
 ## Cool Careers goes straight to the portal (2026-12-03)
 The menu item, the homepage engine card and the "Explore Cool Careers" button open
 `cool-careers.allaboardearth.com/s?from=site` in the same tab (`LINKS.coolCareers`). There the visitor gets the Cool
-Careers music video from YouTube, full screen (Skip / Esc), then the portal's usual card flock, intro film and entry.
+Careers music video from YouTube, full screen (Skip / Esc), then the portal's usual card flock, intro film and entry (portal side released 2026-12-04, checked by Michael on iPhone).
 `/cool-careers`, `/curriculum`, `/mentorship` and `/solar` redirect to the same place, **temporarily** (307), so the page
 can come back. The old page is archived in `archive/cool-careers/` (restore notes in its README; git tag
 `cool-careers-page-live`). Its curriculum, standards and district-approval copy moved to the
@@ -53,6 +53,8 @@ Target: Lighthouse mobile ≥ 85 on every page.
   pill at 390–412px. It now drops the CTA below 560px like the sub pages. Lighthouse mobile accessibility 95 → 100.
 
 ## Open items
+- `/privacy` says YouTube loads only when you choose to play it. True of this site; the portal page the Cool Careers links
+  lead to starts the YouTube video by itself. Decide whether to say so.
 - Security response headers, `/.well-known/security.txt`, immutable caching for hashed assets and the click-to-load Spotify player are live. The Content-Security-Policy is **report-only**; enforcing it is a later, separate step.
 - Spanish copy needs official sign-off (mission, hero, engine names, all sub pages).
 - The felt train wheels are waiting on regenerated art (two Nano Banana edits, specified in `MISSING_ART.md`).
