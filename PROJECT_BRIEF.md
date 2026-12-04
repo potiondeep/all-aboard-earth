@@ -26,11 +26,11 @@ plus Cool Careers, marking the current page. The homepage has its own nav and im
 ## Cool Careers goes straight to the portal (2026-12-03)
 The menu item, the homepage engine card and the "Explore Cool Careers" button open
 `cool-careers.allaboardearth.com/s?from=site` in the same tab (`LINKS.coolCareers`). There the visitor gets the Cool
-Careers music video full screen (Skip / Esc), then the portal's usual card flock, intro film and entry.
+Careers music video from YouTube, full screen (Skip / Esc), then the portal's usual card flock, intro film and entry.
 `/cool-careers`, `/curriculum`, `/mentorship` and `/solar` redirect to the same place, **temporarily** (307), so the page
 can come back. The old page is archived in `archive/cool-careers/` (restore notes in its README; git tag
-`cool-careers-page-live`). Its school-facing copy (four career lines, curriculum, standards, district approval) moved to
-the portal's public `/t/schools`, in English only. The site itself no longer has a school-facing Cool Careers
+`cool-careers-page-live`). Its curriculum, standards and district-approval copy moved to the
+portal's public `/t/schools`, in English only; the four career lines did not. The site itself no longer has a school-facing Cool Careers
 explanation, and `/cool-careers` has left the sitemap. Its art stays in `public/art/cool-careers/`; the homepage uses the
 `cards/` folder, the rest is only used by the archived page.
 
