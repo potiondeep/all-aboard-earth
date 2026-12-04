@@ -37,7 +37,7 @@ export default function Privacy() {
 
       <main className="pv">
         <h1 className="display">Privacy Policy</h1>
-        <div className="pv-date">LAST UPDATED 2026-11-10</div>
+        <div className="pv-date">LAST UPDATED 2026-12-20</div>
         {c.notice && <p className="pv-note">{c.notice}</p>}
 
         <p>All Aboard Earth (“we”, “us”) is a New Mexico education and arts project. This page explains what
@@ -50,7 +50,9 @@ export default function Privacy() {
             We only receive what you choose to send in that email, and we use it to reply to you.</li>
           <li>Your browser stores one small preference on your device, your language choice (English or Spanish). It never leaves your device.</li>
           <li>Videos and music from other services (such as YouTube or Spotify) load only when you choose to play them,
-            and those services have their own privacy policies.</li>
+            and those services have their own privacy policies. One exception: our Cool Careers links open our game portal
+            (cool-careers.allaboardearth.com), which starts our music video from YouTube, without sound, as soon as you
+            arrive (unless your device is set to reduce motion). Your browser connects to YouTube at that point.</li>
           <li>Our hosting provider, Vercel, keeps standard server logs (such as IP address and page requested) for security and reliability.</li>
         </ul>
 
