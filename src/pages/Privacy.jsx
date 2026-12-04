@@ -12,8 +12,8 @@ const copy = {
   es: { nav_cta: "Escríbenos", notice: "Esta política está disponible solo en inglés por ahora. Escríbenos si necesitas ayuda para entenderla." },
 };
 const footer = {
-  en: { footer: "ALL ABOARD EARTH · UP WE GO! 🌱", give: "Donations are held for us by our fiscal sponsor," },
-  es: { footer: "ALL ABOARD EARTH · ¡ARRIBA VAMOS! 🌱", give: "Las donaciones las recibe por nosotros nuestro patrocinador fiscal," },
+  en: { footer: "ALL ABOARD EARTH · UP WE GO! 🌱", give: "Donate through our fiscal sponsor," },
+  es: { footer: "ALL ABOARD EARTH · ¡ARRIBA VAMOS! 🌱", give: "Dona a través de nuestro patrocinador fiscal," },
 };
 
 export default function Privacy() {

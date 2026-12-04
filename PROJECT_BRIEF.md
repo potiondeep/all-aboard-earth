@@ -1,6 +1,6 @@
 # All Aboard Earth site — Project Brief
 
-**Last refreshed:** 2026-11-18 · after commit `bc743ff` + the response-headers branch
+**Last refreshed:** 2026-12-03 · after commit `71a43da` + the donate page
 Read by the All Aboard Earth claude.ai Project on "sync from the repo". Refreshed by Claude Code at the end of every
 session that changes the site (see `CLAUDE.md`). Workflow detail lives in `.claude/skills/aae-site/SKILL.md`.
 
@@ -8,15 +8,19 @@ session that changes the site (see `CLAUDE.md`). Workflow detail lives in `.clau
 The public marketing site, a Vite multi-page React app on Vercel. Every page is bilingual EN/ES; the Spanish is
 unofficial until Michael signs off (`CONTENT_NEEDED.md`). Push to `main` deploys to production.
 
-## Pages (5)
-`/` home · `/cool-careers` · `/edutainment` · `/regenerative-art` · `/contact`
+## Pages (7)
+`/` home · `/cool-careers` · `/edutainment` · `/regenerative-art` · `/contact` · `/donate` · `/privacy` (English only)
+`/donate` (2026-12-03) takes gifts through our fiscal sponsor, the Tessa Foundation (Tessa Horan Foundation Inc, 501(c)(3)),
+which approved it. The button is a plain link to **their** PayPal donate button with "All Aboard Earth" as the purpose
+(`LINKS.paypalDonate`); PayPal offers one-time, monthly and yearly. It also gives the check address and the sponsor fine
+print. Every footer's sponsor line and the page menu lead there. No real test gift has been made yet.
 `/contact` replaced `/book-a-demo` on 2026-09-28 and carries three routes — pilot demo, live show, art commission —
 each with its own mail subject. `/book-a-demo` and `/book-online` 308 to it, and nothing redirects *through* it.
 Its plane clip is `felt-4-loop.*`, not `felt-4.*`: the original is a boomerang (second half = first half reversed), so
 the loop is its forward half with the last 1.25s dissolved back into its own opening. `felt-4.*` stays — there is no
 Desktop original behind it — and derives the loop if it ever needs rebuilding.
 Every CTA opens a pre-addressed email (`mailTo()` in `theme.js`). None go through the old Wix booking flow.
-Every nav carries a **page menu** (`PageMenu` in `src/pages/chrome.jsx`) — a dropdown of the five pages, marking the current page. Pages
+Every nav carries a **page menu** (`PageMenu` in `src/pages/chrome.jsx`) — a dropdown of six pages (all but privacy), marking the current page. Pages
 only — the Cool Careers portal is reached from its own page, by the button closing the spark→paycheck arc. The homepage and Cool Careers have their own nav and import `menuCss` separately.
 
 ## `/cool-careers` — rebuilt 2026-09-28

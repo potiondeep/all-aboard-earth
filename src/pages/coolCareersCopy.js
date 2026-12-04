@@ -127,7 +127,7 @@ export const ccCopy = {
     cta_sub: "One class period. Zero student data. A pipeline that starts in class.",
     cta_btn: "Book a pilot demo",
     footer: "ALL ABOARD EARTH · UP WE GO! 🌱",
-    give: "Donations are held for us by our fiscal sponsor,",
+    give: "Donate through our fiscal sponsor,",
   },
 
   es: {
@@ -237,6 +237,6 @@ export const ccCopy = {
     cta_sub: "Una clase. Cero datos estudiantiles. Una ruta que empieza en el salón.",
     cta_btn: "Reserva una demo",
     footer: "ALL ABOARD EARTH · ¡ARRIBA VAMOS! 🌱",
-    give: "Las donaciones las administra nuestro patrocinador fiscal,",
+    give: "Dona a través de nuestro patrocinador fiscal,",
   },
 };

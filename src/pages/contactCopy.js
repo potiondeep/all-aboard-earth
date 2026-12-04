@@ -48,7 +48,7 @@ export const bdCopy = {
     else_alt: "Or write to us directly:",
 
     footer: "ALL ABOARD EARTH · UP WE GO! 🌱",
-    give: "Donations are held for us by our fiscal sponsor,",
+    give: "Donate through our fiscal sponsor,",
   },
 
   es: {
@@ -95,6 +95,6 @@ export const bdCopy = {
     else_alt: "O escríbenos directamente:",
 
     footer: "ALL ABOARD EARTH · ¡ARRIBA VAMOS! 🌱",
-    give: "Las donaciones las recibe por nosotros nuestro patrocinador fiscal,",
+    give: "Dona a través de nuestro patrocinador fiscal,",
   },
 };

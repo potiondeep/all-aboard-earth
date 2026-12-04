@@ -35,6 +35,11 @@ export const LINKS = {
   // "Hear the music" goes straight to the artist page, not the Wix grooves page.
   spotify: `https://open.spotify.com/artist/${SPOTIFY_ARTIST_ID}`,
   youtube: "https://www.youtube.com/@allaboardearth",
-  donate: "https://www.tessafoundation.org/donate",
+  donate: "/donate",
+  // The Tessa Foundation's own PayPal donate button (hosted on their PayPal; the
+  // id is copied from tessafoundation.org/donate). item_name tags the gift as ours.
+  paypalDonate: "https://www.paypal.com/donate?hosted_button_id=8TBTBCARCBCJG&item_name=All%20Aboard%20Earth",
+  tessa: "https://www.tessafoundation.org",
+  donationMail: mailTo("All Aboard Earth Donation"),
   instagram: "https://www.instagram.com/allaboardearth",
 };
